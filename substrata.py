@@ -6575,4 +6575,3 @@ if __name__ == "__main__":
                 pass
         sys.exit(main_cli(sys.argv[1:]))
     sys.exit(main_gui())
-
